@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Beenie Gunter | Official</title>
+  <meta name="description" content="Official site: music, videos, shows, store, booking."/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Beenie Gunter</span>
+    </a>
+    <nav class="navlinks" aria-label="Primary navigation">
+      <a href="music.html">Music</a>
+      <a href="videos.html">Videos</a>
+      <a href="shows.html">Shows</a>
+      <a href="store.html">Store</a>
+      <a class="iconbtn" href="contact.html" aria-label="Contact / Booking">✉</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+
+<section class="slider" aria-label="Homepage slider">
+  <div class="slide active">
+    <img src="assets/img/hero-1.jpg" alt="Hero slide 1">
+    <div class="overlay" aria-hidden="true"></div>
+    <div class="content">
+      <div class="box">
+        <div class="kicker">Official Website</div>
+        <div class="h1" style="margin:8px 0 10px;">Beenie Gunter</div>
+        <div class="lead" style="margin:0 0 12px;">Music, videos, shows, merch, and booking in one place.</div>
+        <div class="btns">
+          <a class="btn primary" href="#" data-open-modal="listen">Listen Now</a>
+          <a class="btn" href="music.html">Choose Music Service</a>
+          <a class="btn" href="store.html">Shop</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide">
+    <img src="assets/img/hero-2.jpg" alt="Hero slide 2">
+    <div class="overlay" aria-hidden="true"></div>
+    <div class="content">
+      <div class="box">
+        <div class="kicker">New Video</div>
+        <div style="font-size:1.9rem;font-weight:950;margin:8px 0 10px;">Video Out Now</div>
+        <div class="lead" style="margin:0 0 12px;">Replace this with your latest YouTube video link.</div>
+        <div class="btns">
+          <a class="btn primary" href="videos.html">Watch Now</a>
+          <a class="btn" href="shows.html">Upcoming Shows</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide">
+    <img src="assets/img/hero-3.jpg" alt="Hero slide 3">
+    <div class="overlay" aria-hidden="true"></div>
+    <div class="content">
+      <div class="box">
+        <div class="kicker">Merch</div>
+        <div style="font-size:1.9rem;font-weight:950;margin:8px 0 10px;">Official Drops</div>
+        <div class="lead" style="margin:0 0 12px;">T-shirts, hoodies, caps (replace products and prices).</div>
+        <div class="btns">
+          <a class="btn primary" href="store.html">Shop Now</a>
+          <a class="btn" href="contact.html">Booking</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slider-controls">
+    <button class="iconbtn" type="button" id="prevSlide" aria-label="Previous slide">‹</button>
+    <div class="dots" id="dots" aria-label="Slide navigation"></div>
+    <button class="iconbtn" type="button" id="nextSlide" aria-label="Next slide">›</button>
+  </div>
+</section>
+
+<section class="section">
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>New Music</span><span>New Music</span><span>New Music</span><span>New Music</span>
+      <span>New Music</span><span>New Music</span><span>New Music</span><span>New Music</span>
+      <span>New Music</span><span>New Music</span><span>New Music</span><span>New Music</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="grid2">
+    <div class="card pad">
+      <div class="kicker">Latest Release</div>
+      <div style="font-size:1.6rem;font-weight:950;margin:8px 0 10px;">(Replace Title)</div>
+      <div class="lead" style="margin:0 0 12px;">Use the “Listen Now” button to open the artwork modal.</div>
+      <div class="btns">
+        <a class="btn primary" href="#" data-open-modal="listen">Listen Now</a>
+        <a class="btn" href="music.html">Music Links</a>
+      </div>
+      <div class="hr"></div>
+      <div class="meta">Promoters / Sponsors: use the Booking page.</div>
+    </div>
+    <div class="card" style="overflow:hidden;">
+      <img src="assets/img/cover-latest.jpg" alt="Latest release cover" style="height:100%;min-height:320px;object-fit:cover;">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="grid3">
+    <div class="card pad">
+      <div class="kicker">Videos</div>
+      <div style="font-weight:950;margin-top:8px;">Watch latest releases</div>
+      <div class="hr"></div>
+      <a class="btn" href="videos.html">Watch Now</a>
+    </div>
+    <div class="card pad">
+      <div class="kicker">Shows</div>
+      <div style="font-weight:950;margin-top:8px;">Upcoming dates</div>
+      <div class="hr"></div>
+      <a class="btn" href="shows.html">View Shows</a>
+    </div>
+    <div class="card pad">
+      <div class="kicker">Store</div>
+      <div style="font-weight:950;margin-top:8px;">Official merchandise</div>
+      <div class="hr"></div>
+      <a class="btn" href="store.html">Shop Merch</a>
+    </div>
+  </div>
+</section>
+
+<div class="modal" id="listenModal" aria-hidden="true">
+  <div class="panel">
+    <div class="art">
+      <button class="close" id="closeModal" aria-label="Close">✕</button>
+      <img src="assets/img/cover-latest.jpg" alt="Artwork">
+    </div>
+    <div class="cta">
+      <a class="ring" href="music.html">Listen Now</a>
+    </div>
+  </div>
+</div>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="grid3" style="gap:12px;display:grid;grid-template-columns:repeat(3,1fr)">
+      <div>
+        <div class="kicker">Official</div>
+        <div style="font-weight:950;text-transform:uppercase;letter-spacing:.06em;margin-top:6px;">Beenie Gunter</div>
+        <div class="meta">Uganda</div>
+      </div>
+      <div>
+        <div class="kicker">Links</div>
+        <div class="meta" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
+          <a href="https://web.facebook.com/beeniegundadda" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://twitter.com/beenieguntalk" target="_blank" rel="noopener">X</a>
+          <a href="https://instagram.com/beeniegunter" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.youtube.com/@BeenieGunterOfficial" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+      <div>
+        <div class="kicker">Legal</div>
+        <div class="meta" style="margin-top:8px">© <span id="year"></span> Beenie Gunter. All rights reserved.</div>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
